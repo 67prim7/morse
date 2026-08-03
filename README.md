@@ -4,6 +4,10 @@ Firmware for a standalone device that lets you key in International Morse Code o
 
 See `docs/specs.md` for the full external and internal specification, and `docs/hardware.md` for the wiring diagram. The firmware follows the author's own Abstract Job Architecture (AJA): `components/morse_domain/` holds the hardware-agnostic domain model (`MorseElementSequence`, `MorseDisplayBuffer`), `components/morse_application/{ports,routines,utils,defs,jobs}/` is hardware-agnostic C++20 (concepts + plain functions + three RTOS-task Jobs) built on top of it, `components/morse_esp32/` holds the ESP-IDF adapters, and `main/main.cpp` is the composition root that wires them together.
 
+## Demonstration Video
+
+Available on [Google Drive](https://drive.google.com/file/d/1EWlrhx4pFivhiRy4exG7Z72IZVqr4Laf/view?usp=sharing).
+
 ## Hardware
 
 | ESP Pin     | Device                                                  | Pin                        |
