@@ -1,0 +1,13 @@
+# ESP-IDF build artifacts
+build/
+managed_components/
+dependencies.lock
+
+# sdkconfig backups (sdkconfig itself is tracked; only ignore auto-generated backups)
+sdkconfig.old
+
+# OS / editor cruft
+.DS_Store
+*.swp
+*.swo
+*~
